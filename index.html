@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Inmobiliaria Exclusiva - Zaida</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fucsia: #dd116f;
+            --crema: #fdfaf5;
+            --blanco: #ffffff;
+            --dark: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--blanco);
+            color: var(--dark);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .bg-crema { background-color: var(--crema); }
+        .text-fucsia { color: var(--fucsia); }
+        .bg-fucsia { background-color: var(--fucsia); }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-shadow {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card-shadow:hover {
+            transform: translateY(-5px);
+        }
+
+        .timeline-dot {
+            width: 20px;
+            height: 20px;
+            background-color: var(--fucsia);
+            border: 4px solid var(--crema);
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .appointment-box {
+            border: 2px solid var(--fucsia);
+            background: white;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            display: inline-block;
+            box-shadow: 0 20px 40px rgba(221, 17, 111, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .timeline-dot {
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center text-center text-white hero-gradient">
+        <div class="container mx-auto px-6">
+            <span class="uppercase tracking-widest text-sm mb-4 block font-semibold">Exclusividad Inmobiliaria</span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Zaida, así vamos a vender tu casa por un precio óptimo de mercado</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-light">
+                Transformamos el potencial de la <strong>calle Tres de Noviembre, 31E</strong> en una oportunidad de inversión de lujo.
+            </p>
+            <div class="flex flex-col items-center gap-4">
+                <a href="#cita" class="bg-fucsia hover:opacity-90 text-white px-10 py-4 rounded-full transition duration-300 font-semibold inline-block text-lg shadow-lg">
+                    Ver nuestra cita agendada
+                </a>
+                <a href="tel:627443459" class="text-white hover:text-fucsia transition font-semibold">
+                    📞 627 443 459
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Datos de la Propiedad -->
+    <section class="py-20 bg-crema">
+        <div class="container mx-auto px-6">
+            <div class="bg-white p-8 md:p-12 rounded-2xl card-shadow flex flex-wrap items-center">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Tu Propiedad</h2>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 flex items-center justify-center bg-fucsia/10 rounded-full mr-3 text-fucsia">✓</span>
+                            <strong>Ubicación:</strong> &nbsp;calle Tres de Noviembre, 31E
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 flex items-center justify-center bg-fucsia/10 rounded-full mr-3 text-fucsia">✓</span>
+                            <strong>Superficie:</strong> &nbsp;90 m² (aprox)
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 flex items-center justify-center bg-fucsia/10 rounded-full mr-3 text-fucsia">✓</span>
+                            <strong>Construcción:</strong> &nbsp;Año 1977
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 flex items-center justify-center bg-fucsia/10 rounded-full mr-3 text-fucsia">✓</span>
+                            <strong>Estado:</strong> &nbsp;<span class="text-fucsia font-semibold uppercase">Necesita reforma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=800" alt="Interior a reformar" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa Competitivo -->
+    <section id="valoracion" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4 italic">Análisis Comparativo de Mercado</h2>
+            <p class="text-gray-600 mb-12">Cómo se sitúa tu piso frente a la competencia actual en la zona.</p>
+            
+            <div class="overflow-x-auto mb-16">
+                <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden card-shadow">
+                    <thead>
+                        <tr class="bg-dark text-white">
+                            <th class="p-6">Propiedad</th>
+                            <th class="p-6">Estado</th>
+                            <th class="p-6 text-right">Precio de Mercado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="p-6">Inmueble A - Zona Centro</td>
+                            <td class="p-6">Reformado</td>
+                            <td class="p-6 text-right font-semibold">275.000€</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-fucsia font-bold">Tu Piso (Tres de Noviembre)</td>
+                            <td class="p-6 italic font-semibold">Para Reformar</td>
+                            <td class="p-6 text-right text-fucsia font-bold">Ver Valoración ↓</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6">Inmueble B - Calle paralela</td>
+                            <td class="p-6">Original</td>
+                            <td class="p-6 text-right font-semibold">170.000€</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6">Inmueble C - Zona próxima</td>
+                            <td class="p-6">Semi-reformado</td>
+                            <td class="p-6 text-right font-semibold">219.000€</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-crema rounded-2xl border-b-4 border-gray-300">
+                    <h3 class="text-lg uppercase tracking-widest mb-2 font-bold">Precio Mínimo</h3>
+                    <p class="text-3xl font-bold text-gray-800">253.000€</p>
+                </div>
+                <div class="p-8 bg-white rounded-2xl border-4 border-fucsia scale-105 shadow-2xl relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-fucsia text-white px-4 py-1 rounded text-sm uppercase font-bold">Nuestro Objetivo</div>
+                    <h3 class="text-lg uppercase tracking-widest mb-2 font-bold text-fucsia">Precio Óptimo</h3>
+                    <p class="text-4xl font-bold">267.000€</p>
+                </div>
+                <div class="p-8 bg-crema rounded-2xl border-b-4 border-gray-300">
+                    <h3 class="text-lg uppercase tracking-widest mb-2 font-bold">Precio Máximo</h3>
+                    <p class="text-3xl font-bold text-gray-800">280.000€</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap de Venta -->
+    <section class="py-20 bg-dark text-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Tu Hoja de Ruta al Éxito</h2>
+            
+            <div class="relative">
+                <div class="hidden md:block absolute left-1/2 h-full w-0.5 bg-gray-700 transform -translate-x-1/2"></div>
+                
+                <div class="space-y-12 relative">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between w-full">
+                        <div class="w-full md:w-[45%] text-right hidden md:block">
+                            <h3 class="text-fucsia text-2xl font-bold">01. Valoración</h3>
+                            <p class="text-gray-400">Estudio pormenorizado del mercado real.</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-full md:w-[45%] md:hidden mb-4">
+                             <h3 class="text-fucsia text-2xl font-bold">01. Valoración</h3>
+                        </div>
+                        <div class="w-full md:w-[45%] text-left">
+                            <p class="md:hidden text-gray-400">Estudio pormenorizado del mercado real.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between w-full">
+                        <div class="w-full md:w-[45%]"></div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-full md:w-[45%] text-left">
+                            <h3 class="text-fucsia text-2xl font-bold">02. Papeleo</h3>
+                            <p class="text-gray-400">Gestión documental exhaustiva para una venta segura.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between w-full">
+                        <div class="w-full md:w-[45%] text-right">
+                            <h3 class="text-fucsia text-2xl font-bold">03. Marketing Premium</h3>
+                            <p class="text-gray-400">Home staging virtual y fotografía de alta gama.</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-full md:w-[45%] text-left md:hidden mt-4">
+                            <h3 class="text-fucsia text-2xl font-bold">03. Marketing Premium</h3>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between w-full">
+                        <div class="w-full md:w-[45%]"></div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-full md:w-[45%] text-left">
+                            <h3 class="text-fucsia text-2xl font-bold">04. Lanzamiento</h3>
+                            <p class="text-gray-400">Exposición máxima en portales y Red Afilia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between w-full">
+                        <div class="w-full md:w-[45%] text-right">
+                            <h3 class="text-fucsia text-2xl font-bold">05. Cierre</h3>
+                            <p class="text-gray-400">Negociación final y firma en notaría.</p>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-full md:w-[45%] text-left md:hidden mt-4">
+                            <h3 class="text-fucsia text-2xl font-bold">05. Cierre</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Invisible -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Marketing Invisible: La Fuerza Silenciosa</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Filtrado y conexión con el comprador adecuado.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="flex gap-6 items-start p-8 rounded-2xl bg-crema">
+                    <div class="text-4xl">🌐</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-3">Red Afilia</h3>
+                        <p class="text-gray-600">Más de 100 profesionales en Cantabria trabajando para ti.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-6 items-start p-8 rounded-2xl bg-crema">
+                    <div class="text-4xl">🛡️</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-3">Filtro de Solvencia</h3>
+                        <p class="text-gray-600">Solo visitas reales con estudio financiero aprobado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment / CTA Section -->
+    <footer id="cita" class="bg-crema py-20 border-t border-gray-200">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8 italic">Zaida, nos vemos pronto</h2>
+            
+            <div class="appointment-box mb-10">
+                <p class="text-fucsia uppercase tracking-widest font-bold mb-2">Cita Concertada</p>
+                <div class="text-3xl md:text-4xl font-bold text-dark mb-2">Miércoles, 15 de Abril</div>
+                <div class="text-2xl text-gray-600 font-light">a las 13:00h</div>
+            </div>
+
+            <p class="text-gray-600 max-w-xl mx-auto mb-8">
+                Tengo preparada toda la estrategia detallada para que la revisemos juntos en nuestra reunión. 
+                Si necesitas cualquier cambio, no dudes en llamarme.
+            </p>
+
+            <a href="tel:627443459" class="inline-flex items-center gap-3 text-fucsia font-bold text-xl hover:scale-105 transition">
+                <span>📞</span> 627 443 459
+            </a>
+
+            <p class="mt-20 text-gray-400 text-xs">
+                &copy; 2024 Luxury Real Estate Marketing - Estrategia exclusiva para calle Tres de Noviembre, 31E.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
